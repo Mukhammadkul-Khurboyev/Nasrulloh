@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportX Ultra | Premium Fitness Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">SPORT<span>X</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Asosiy</a></li>
+                <li><a href="#categories">Kategoriyalar</a></li>
+                <li><a href="#products">Mahsulotlar</a></li>
+                <li><a href="#brands">Brendlar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+            <div class="nav-btns">
+                <i class="fas fa-search"></i>
+                <div class="cart-wrapper">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <button class="login-trigger" onclick="toggleModal()">KIRISH</button>
+            </div>
+            <div class="mobile-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="slide-content container">
+                <h1 class="reveal">LIMITLARNI <br><span>PARCHALA</span></h1>
+                <p>Professional sport anjomlari va kiyimlarining eksklyuziv kolleksiyasi.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn-red">XARIDNI BOSHLASH</a>
+                    <a href="#" class="btn-white">YANGI TO'PLAM</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats container">
+        <div class="stat-item">
+            <i class="fas fa-shipping-fast"></i>
+            <div><h4>Tezkor Yetkazib Berish</h4><p>24 soat ichida qo'lingizda</p></div>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-shield-alt"></i>
+            <div><h4>Sifat Kafolati</h4><p>100% original mahsulotlar</p></div>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-headset"></i>
+            <div><h4>24/7 Qo'llab-quvvatlash</h4><p>Mutaxassis maslahati</p></div>
+        </div>
+    </section>
+
+    <section class="categories container" id="categories">
+        <h2 class="main-title">YO'NALISHLAR</h2>
+        <div class="cat-wrapper">
+            <div class="cat-box big" style="background-image: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800')">
+                <div class="cat-info"><h3>KUCH VA ENERGIYA</h3><button>Ko'rish</button></div>
+            </div>
+            <div class="cat-box" style="background-image: url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800')">
+                <div class="cat-info"><h3>SPORT KIYIMLARI</h3><button>Ko'rish</button></div>
+            </div>
+            <div class="cat-box" style="background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800')">
+                <div class="cat-info"><h3>POYABZALLAR</h3><button>Ko'rish</button></div>
+            </div>
+            <div class="cat-box wide" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800')">
+                <div class="cat-info"><h3>YOGA VA RELAX</h3><button>Ko'rish</button></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products container" id="products">
+        <div class="section-header">
+            <h2 class="main-title">OMMABOP MAHSULOTLAR</h2>
+            <div class="filter-tabs">
+                <span class="active">Hammasi</span>
+                <span>Kiyimlar</span>
+                <span>Ozuqalar</span>
+            </div>
+        </div>
+        <div class="product-grid" id="mainGrid">
+            </div>
+    </section>
+
+    <section class="brands container" id="brands">
+        <div class="brand-track">
+            <span>NIKE</span><span>ADIDAS</span><span>PUMA</span><span>REEBOK</span><span>UNDER ARMOUR</span><span>NIKE</span>
+        </div>
+    </section>
+
+    <section class="testimonials container">
+        <h2 class="main-title">MIJOZLARIMIZ NIMA DEYDI?</h2>
+        <div class="test-grid">
+            <div class="test-card">
+                <div class="stars">★★★★★</div>
+                <p>"Mahsulot sifati kutilganidan a'lo. Yetkazib berish xizmati ham juda tez ekan."</p>
+                <h5>Azizbek T.</h5>
+            </div>
+            <div class="test-card">
+                <div class="stars">★★★★★</div>
+                <p>"Proteinlar haqiqiy va natijasi darrov sezildi. Rahmat SportX!"</p>
+                <h5>Malika O.</h5>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container footer-top">
+            <div class="f-col about">
+                <a href="#" class="logo">SPORT<span>X</span></a>
+                <p>Biz O'zbekistondagi eng yirik sport ekotizimini yaratmoqdamiz. Maqsadimiz — har bir insonni sog'lom turmush tarziga chorlash.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="f-col">
+                <h4>DO'KON</h4>
+                <ul>
+                    <li><a href="#">Yangi kelganlar</a></li>
+                    <li><a href="#">Chegirmalar</a></li>
+                    <li><a href="#">Erkaklar uchun</a></li>
+                    <li><a href="#">Ayollar uchun</a></li>
+                </ul>
+            </div>
+            <div class="f-col">
+                <h4>YORDAM</h4>
+                <ul>
+                    <li><a href="#">Yetkazib berish</a></li>
+                    <li><a href="#">To'lov usullari</a></li>
+                    <li><a href="#">Qaytarish siyosati</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="f-col contact">
+                <h4>ALOQA</h4>
+                <p><i class="fas fa-phone-alt"></i> +998 71 200 00 00</p>
+                <p><i class="fas fa-envelope"></i> support@sportx.uz</p>
+                <p><i class="fas fa-map-marker-alt"></i> Toshkent sh., Chilonzor, 10-kvartal</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 SPORTX Premium Marketplace. Barcha huquqlar himoyalangan.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <span>PAYME / CLICK</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="authModal">
+        <div class="modal-box">
+            <span class="close-modal" onclick="toggleModal()">&times;</span>
+            <div class="modal-content">
+                <h2>XUSH KELIBSIZ</h2>
+                <input type="text" placeholder="Email yoki telefon">
+                <input type="password" placeholder="Parol">
+                <button class="btn-red w-100">KIRISH</button>
+                <p>Hali a'zo emasmisiz? <a href="#">Ro'yxatdan o'tish</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
